@@ -1,4 +1,4 @@
-# Welcome to the Predoctoral Fellowship Program
+# Predoctoral Fellowship Program
 *A guided pathway for professionals transitioning into PhD research.*
 
 ## Program Mission
