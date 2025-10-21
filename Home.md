@@ -54,6 +54,6 @@ This wiki is the central hub for all program information. To learn more, please 
 * **[FAQ](FAQ)**: Frequently Asked Questions.
 
 ## Contact
-For any questions not covered in this wiki, please feel free to [open an issue in this repository](link-to-your-repo/issues) or contact the Program Coordinator drd.ing.dipl. Marian Banica (@banica) 
+For any questions not covered in this wiki, please feel free to [open an issue in this repository](/issues) or contact the Program Coordinator drd.ing.dipl. Marian Banica (@banica) 
 
 
