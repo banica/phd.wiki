@@ -1,6 +1,3 @@
-Here’s your text formatted properly for a **GitHub Wiki page** (using Markdown syntax):
-
----
 
 # Întrebări Interviu
 
@@ -59,3 +56,7 @@ Here’s your text formatted properly for a **GitHub Wiki page** (using Markdown
 * Considerații generale legate de **reglajul frecvenței** în sistemele electroenergetice
 * **Schimbul de semnale** între **CEE/CEF** și sistemul **EMS/SCADA** de la **DEN**
 * **Calculul regimului permanent** – metode de calcul, principii generale
+
+
+## Extra
+* Timp tranzitoriu, timp mort
