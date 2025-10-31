@@ -9,7 +9,7 @@
 * Ce este o **funcție de transfer**
 * Ce înseamnă **grade de libertate**
 * Structura **SRA**
-* Ce ai făcut la **ARAMCO**
+* Ce ai făcut la **x** laborator
 * Ce este un **PID**
 * Ce componente are **PID**
 * Ce efecte au componentele PID
